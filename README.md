@@ -2,7 +2,7 @@
 
 A small Windows program that installs the Sweet Brothers' made maps for IL-2 Great Battles into your game folder, keeps them up to date and removes old versions. No Mods mode is needed.
 
-**[Download](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest)** · **[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/zSsmYNPUm)**
+**[Download](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest)** · **[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/uX4tx2kNBy)**
 
 ![The installer's window: the game folder, and the maps to install](images/window-wwii.png)
 
@@ -18,6 +18,6 @@ It comes in light, dark and WWII. This is dark:
 
 ## Fly with us
 
-Find our servers and pilots at [www.swebro.com](https://www.swebro.com), and join us on [Discord](https://discord.gg/zSsmYNPUm) for help or to fly together.
+Find our servers and pilots at [www.swebro.com](https://www.swebro.com), and join us on [Discord](https://discord.gg/uX4tx2kNBy) for help or to fly together.
 
 This repository holds only the releases.
